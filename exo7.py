@@ -7,15 +7,19 @@ tailleListeBinomes = len(liste)/2
 
 groupes = []
 
+
+# Version 2.2
 for i in range(len(liste)):
     for j in range(2):
         binomes = []
-        eleve1 = choice(liste)
-        eleve2 = choice(liste)
+        eleve1 = choice(liste) # str
         binomes.append(eleve1)
+        eleve2 = choice(liste) # str 
         binomes.append(eleve2)
     groupes.append(binomes)
-    print(groupes)
+    liste.pop(liste.index(eleve1))
+    liste.pop(liste.index(eleve2))
+print(groupes)
 
 
 
@@ -24,8 +28,37 @@ for i in range(len(liste)):
 
 
 
+
+
+
+
+# Version 2.1 
 #for i in range(len(liste)):
-    #choix = choice(liste)
-    #binome = []
-    #print(list.pop(liste[choix]))
-    #groupes.append(choix)
+    #for j in range(2):
+        #binomes = []
+        #eleve1 = choice(liste) # str
+        #eleve2 = choice(liste) # str 
+        #binomes.append(eleve1)
+        #binomes.append(eleve2)
+    #groupes.append(binomes)
+    #liste.pop(eleve1)
+    #liste.pop(liste[eleve2])
+#print(groupes)
+
+
+
+
+
+
+
+
+# Version 2.0
+#for i in range(len(liste)):
+    #for j in range(2):
+        #binomes = []
+        #eleve1 = choice(liste)
+        #eleve2 = choice(liste)
+        #binomes.append(eleve1)
+        #binomes.append(eleve2)
+    #groupes.append(binomes)
+#print(groupes)
